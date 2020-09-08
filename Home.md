@@ -1,1 +1,3 @@
-Welcome to the kaptellaview-wiki wiki!
+## Welcome to the Kaptellaview Wiki!
+
+Join the Discord:
